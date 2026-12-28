@@ -14,7 +14,7 @@
 
 Windows peut afficher « Windows a protégé votre ordinateur », parce que le lanceur n'est pas signé : **Informations complémentaires**, puis **Exécuter quand même**. Le lanceur ne demande jamais ton mot de passe : ton compte reste dans le lanceur officiel de Minecraft.
 
-8 Go de mémoire pour le jeu sont conseillés. Pour installer à la main avec NeoForge 26.1.2.130, prendre `astranox-1.3.1.jar`.
+8 Go de mémoire pour le jeu sont conseillés ; le lanceur permet de monter jusqu’à 32 Go si le PC en a assez. Pour installer à la main avec NeoForge 26.1.2.130, prendre `astranox-1.3.1.jar`.
 
 ## Ce qui t'attend
 - **Des cités vivantes** : habitants, vraies boutiques, une monnaie, des quêtes suivies à l'écran.
