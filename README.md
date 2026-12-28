@@ -8,7 +8,7 @@
 
 1. Ouvre une fois le lanceur officiel de **Minecraft Java**, puis ferme-le.
 2. Télécharge **Astranox.exe**, ouvre-le et clique sur **Jouer**, au centre du trou noir. Il installe tout (environ 900 Mo, prévoir 3 Go libres), puis se met à jour tout seul.
-3. Dans la fenêtre Minecraft, choisis le profil **Astranox** et clique sur Jouer. Le serveur Astranox est déjà dans **Multijoueur**.
+3. Le jeu démarre tout seul : la fenêtre de Minecraft s'ouvre quelques secondes, laisse-la faire. Si elle pose une question, réponds-y ; si rien ne bouge, choisis le profil **Astranox** et clique sur Jouer. Le serveur Astranox est déjà dans **Multijoueur**.
 
 Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que le lanceur n'est pas signé : **Informations complémentaires**, puis **Exécuter quand même**. Le lanceur ne demande jamais ton mot de passe.
 
