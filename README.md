@@ -15,7 +15,28 @@ Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que l
 <!-- nouveautes : écrit par nouveautes.py, ne pas modifier ici -->
 ## Nouveautés
 
-<details open><summary><b>1.15.0</b> : Trois villes habitées <sub>(2 janvier 2027)</sub></summary>
+<details open><summary><b>1.15.1</b> : Corrections des dialogues et des récits <sub>(2 janvier 2027)</sub></summary>
+
+#### Corrigé
+
+- Parler à un garde, à un aubergiste ou à un souverain ne te déconnecte plus du serveur. La liste des bâtiments de la ville était devenue trop longue : elle tient maintenant sur plusieurs pages, avec « D'autres choix… ».
+- Le jeu ne plante plus quand le Roi commence à raconter une histoire.
+- Le jeu ne plante plus quand on casse une vitrine de boutique.
+
+<details><summary>English</summary>
+
+**Dialogue and story fixes** (2 January 2027)
+
+#### Fixed
+
+- Talking to a guard, an innkeeper or a ruler no longer disconnects you from the server. The list of city buildings had become too long: it now spans several pages, with “More choices…”.
+- The game no longer crashes when the King starts telling a story.
+- The game no longer crashes when a shop window is broken.
+
+</details>
+</details>
+
+<details><summary><b>1.15.0</b> : Trois villes habitées <sub>(2 janvier 2027)</sub></summary>
 
 #### Nouveau
 
