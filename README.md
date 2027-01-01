@@ -15,7 +15,46 @@ Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que l
 <!-- nouveautes : écrit par nouveautes.py, ne pas modifier ici -->
 ## Nouveautés
 
-<details open><summary><b>1.13.0</b> : Les villes prennent vie <sub>(1er janvier 2027)</sub></summary>
+<details open><summary><b>1.14.0</b> : Trois nouvelles villes <sub>(1er janvier 2027)</sub></summary>
+
+#### Nouveau
+
+- Trois nouvelles grandes villes : Hoshuan dans la montagne, Velgrod dans les terres froides et Quillara dans la jungle.
+- Elles sont dans le livre, page « Voyage ». Une fois une ville découverte, le bouton « Aller » t'y emmène, et /ville aussi.
+- Les trois villes viennent d'ouvrir : passants et marchands de tous les jours sont là. Leurs souverains, leurs habitants à histoire et leurs quêtes arriveront dans une prochaine mise à jour.
+
+#### Amélioré
+
+- Dans un monde déjà joué, les trois villes naissent seulement sur des terres où personne n'est encore allé. Rien de ce que tu as construit ne bouge, et les cinq autres villes restent où elles sont.
+- Sur un serveur, le sous-sol des maisons achetées se prépare dès le démarrage : moins d'attente avant de pouvoir creuser.
+
+#### Corrigé
+
+- Le message près d'une maison gratuite est plus court et ne dépasse plus de l'écran.
+
+<details><summary>English</summary>
+
+**Three new cities** (1 January 2027)
+
+#### New
+
+- Three new great cities: Hoshuan in the mountains, Velgrod in the cold lands and Quillara in the jungle.
+- They are in the book, on the “Travel” page. Once a city is discovered, the “Go” button takes you there, and so does /ville.
+- The three cities have just opened: passers-by and everyday merchants are there. Their sovereigns, story characters and quests will come in a later update.
+
+#### Improved
+
+- In a world you already play in, the three cities only appear on land nobody has visited yet. Nothing you built moves, and the five other cities stay where they are.
+- On a server, the ground under bought homes is prepared at startup: less waiting before you can dig.
+
+#### Fixed
+
+- The message near a free home is shorter and no longer runs off the screen.
+
+</details>
+</details>
+
+<details><summary><b>1.13.0</b> : Les villes prennent vie <sub>(1er janvier 2027)</sub></summary>
 
 #### Nouveau
 
