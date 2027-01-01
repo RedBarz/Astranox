@@ -15,7 +15,60 @@ Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que l
 <!-- nouveautes : écrit par nouveautes.py, ne pas modifier ici -->
 ## Nouveautés
 
-<details open><summary><b>1.14.0</b> : Trois nouvelles villes <sub>(1er janvier 2027)</sub></summary>
+<details open><summary><b>1.15.0</b> : Trois villes habitées <sub>(2 janvier 2027)</sub></summary>
+
+#### Nouveau
+
+- Hoshuan, Velgrod et Quillara sont habitées : familles, enfants, anciens, gardes et artisans, avec les habits de leur ville. Ils mangent à table et dorment dans un lit.
+- 67 marchands de plus : 23 à Hoshuan, 23 à Velgrod et 21 à Quillara. Thé, soieries, cerfs-volants, fourrures, cloches, jouets, cacao, flûtes, tissages… et aussi auberges, potions et enchanteurs.
+- Trois souveraines à rencontrer : Dame Haruyin à Hoshuan, Radmila à Velgrod et Tikari à Quillara. Elles racontent leur ville et te demandent conseil.
+- Trois quêtes, une par ville : « Le petit feu » à Hoshuan, « Le centième bouleau » à Velgrod et « Trois lits » à Quillara.
+- Un cadeau garanti par quête, pour chaque joueur : la Lanterne de Hoshuan, le Ruban de la cloche et la Corde aux trois nœuds.
+- Une vieille lettre déchirée en trois : chaque nouvelle ville en garde un morceau, à lire dans ton carnet.
+- Trois nouveaux films, à revoir dans le carnet et à passer avec Échap.
+- Les habitants des trois villes ont leurs propres phrases et leurs voix, et chaque ville a ses petits bruits.
+
+#### Amélioré
+
+- Si ces villes existent déjà dans ton monde, leurs habitants arrivent tout seuls, sans commande. Tes maisons, tes coffres et tes blocs ne bougent pas.
+- Le carnet a quatre nouveaux chapitres : Hoshuan, Velgrod, Quillara et la lettre.
+- À Velgrod, il y a moins de passants qu'avant, mais chacun a sa place et son lit.
+
+#### Corrigé
+
+- Autour de Quillara, la jungle pousse jusqu'à la ville au lieu de laisser des plaques de pierre nue. Cela vaut pour les terres où personne n'est encore allé.
+- Les blocs de Hoshuan et de Quillara sont bien rangés dans le menu créatif.
+
+<details><summary>English</summary>
+
+**Three living cities** (2 January 2027)
+
+#### New
+
+- Hoshuan, Velgrod and Quillara are now lived in: families, children, elders, guards and craftspeople, dressed in the style of their city. They eat at tables and sleep in beds.
+- 67 more merchants: 23 in Hoshuan, 23 in Velgrod and 21 in Quillara. Tea, silks, kites, furs, bells, toys, cocoa, flutes, weavings… along with inns, potions and enchanters.
+- Three rulers to meet: Lady Haruyin in Hoshuan, Radmila in Velgrod and Tikari in Quillara. They tell you about their city and ask for your advice.
+- Three quests, one per city: “The small fire” in Hoshuan, “The hundredth birch” in Velgrod and “Three beds” in Quillara.
+- One guaranteed gift per quest, for each player: the Lantern of Hoshuan, the Ribbon of the Bell and the Three-Knot Cord.
+- An old letter torn in three: each new city keeps one piece, to read in your notebook.
+- Three new films, which you can watch again from the notebook and skip with Escape.
+- The people of the three cities have their own lines and voices, and each city has its own small sounds.
+
+#### Improved
+
+- If these cities already exist in your world, their people arrive on their own, with no command. Your homes, chests and blocks do not move.
+- The notebook has four new chapters: Hoshuan, Velgrod, Quillara and the letter.
+- Velgrod has fewer passers-by than before, but each one has a place and a bed.
+
+#### Fixed
+
+- Around Quillara, the jungle now grows right up to the city instead of leaving patches of bare stone. This applies to land nobody has visited yet.
+- Hoshuan and Quillara blocks are now properly sorted in the creative menu.
+
+</details>
+</details>
+
+<details><summary><b>1.14.0</b> : Trois nouvelles villes <sub>(1er janvier 2027)</sub></summary>
 
 #### Nouveau
 
