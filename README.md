@@ -15,7 +15,42 @@ Si Windows affiche « Windows a protégé votre ordinateur », c'est parce que l
 <!-- nouveautes : écrit par nouveautes.py, ne pas modifier ici -->
 ## Nouveautés
 
-<details open><summary><b>1.15.1</b> : Corrections des dialogues et des récits <sub>(2 janvier 2027)</sub></summary>
+<details open><summary><b>1.15.2</b> : Un vrai intendant, et la Résonance du Sceptre <sub>(2 janvier 2027)</sub></summary>
+
+#### Nouveau
+
+- Nouvel enchantement : Résonance (I à III), pour le Sceptre de Genèse seulement. Ses deux grands sorts se rechargent plus vite, 8 % par niveau. Le livre se vend chez les enchanteurs des grandes villes et se pose à l'enclume.
+- Le Sceptre de Genèse accepte aussi Butin : les monstres tués par ses sorts laissent plus d'objets.
+
+#### Amélioré
+
+- L'intendant range enfin tout seul : parle-lui, ouvre l'onglet des coffres et clique sur « Tout organiser ». Il choisit à quoi sert chaque coffre sans étiquette, puis il range tout. Un intendant embauché à partir de maintenant le fait sans qu'on le lui demande.
+- Il porte neuf piles par trajet au lieu d'une, et va d'un coffre à l'autre sans revenir à chaque fois.
+- Il range aussi l'intérieur des coffres : piles réunies, objets dans l'ordre.
+- Il te dit quand il a fini, et ce qui lui manque comme place.
+- Il ne touche ni aux coffres « privé », ni aux boîtes de Shulker, ni aux objets qui ont un nom, ni au coffre d'un autre employé.
+
+<details><summary>English</summary>
+
+**A real steward, and the Sceptre's Resonance** (2 January 2027)
+
+#### New
+
+- New enchantment: Resonance (I to III), for the Sceptre of Genesis only. Its two great spells recharge faster, 8% per level. The book is sold by the enchanters of the great cities and applied at an anvil.
+- The Sceptre of Genesis also accepts Looting: monsters killed by its spells drop more items.
+
+#### Improved
+
+- The steward finally sorts on their own: talk to them, open the chests tab and click “Sort everything”. They choose what each chest without a label is for, then sort everything. A steward hired from now on does it without being asked.
+- They carry nine stacks per trip instead of one, and go from chest to chest without coming back each time.
+- They also tidy the inside of chests: merged stacks, items in order.
+- They tell you when they are done, and what they have no room for.
+- They never touch “private” chests, shulker boxes, named items or another employee's chest.
+
+</details>
+</details>
+
+<details><summary><b>1.15.1</b> : Corrections des dialogues et des récits <sub>(2 janvier 2027)</sub></summary>
 
 #### Corrigé
 
